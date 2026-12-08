@@ -8,6 +8,16 @@ This repository implements community operations behavior around initiatives and 
 
 ## Run
 
+Start the browser application:
+
+```powershell
+go run ./cmd/server
+```
+
+Open `http://127.0.0.1:4173`.
+
+Run the command-line demonstration:
+
 ```powershell
 go run ./cmd/demo
 ```

@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-community-command-center.github.io",
+  "iv": "XJoSK06rSNMk1sj4",
+  "authTag": "45PqzoEklRsQUzvOcfGj8Q",
+  "ciphertext": "faxU3EHQSjz9NSqqr1jEuz-1-D8fRhSX30R839IS5TjuNIztmF0-wSUooWq2gbYe-_QEh7S5v0h6gOieM9laCofGU_dqME-BY2WiJesgyRvtNvSwhYi2XnSfQXnPRi7ph_Nqs8Aw_kv62gZvrfKX-C8FXHWy3iNbUBXf8keXpyl7r147Ow9cCNLw0GXs5cYaDRxYLdTzYO1JksAhXIdtWlTugPuJHsCxWIwYC8chAR7cqLeMWSQJ5SWl3LLdLREWLWwdFr9YFG0m5EeRhDtRk0Z_wNtyAa8ndqn9kw7pXmmQ5Lams1BQOiW3RsaDA9mVjANyzdez_p8OgneBhPnci30E20Jm2-VOvdM7gX7kY3Bsesxnecv998hFuwOrqH7vzCOtSiXDa6xFW42y-L6Yw3tbyQ1qdV6IiLVvxSQh2VsTpXR4tXCdh60mFgoX3KpXTrH9o-QhWO8K9Ek3qNyp44gROAFG_EPHiaOmYM_Gs2kTp3jX_PdCGnfyGGJ2C_qIVDnenCiy4ZJBCxYAxBKsslaKDbgnf-kimUHcyXe-Aq_2OKsjjpXjK-PvdW9G148phc9OgoS024yz9nE0E3eq4EIbS2hnXTKkzaVLPqixjLWJVJi7J-YOcohcAD2q0ibuWAlgr1h_h1SFhv4rALjNGVG9gZ8CE6RYdftnKnxMIly0eQMa4d4V1Hk5YR0Htz9Oa2eEFGdHCdTscft7Ggk_vMCB8JPxk_0FbaxdSzR6-3Vk9w26aG9gBlxkPiFmkXMO6182pithNVpPCk2fLRSOKi8M7FkZkiIrdUPLjSY3o2jWe2aIoUFyTA",
+  "encryptedAt": "2026-12-11T05:35:23.976Z"
+}

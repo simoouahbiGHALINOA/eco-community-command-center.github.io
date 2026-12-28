@@ -18,6 +18,7 @@
          height="61"
          style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
 </p>
+<!-- ECO-SYS LICENSE BRANDING END -->
 
 # ECO-SYS | COMMUNITY COMMAND CENTER.GITHUB.IO
 
@@ -66,6 +67,27 @@ The repository should be developed and reviewed against explicit contracts and v
 ## Repository Structure
 
 Project-specific paths vary. The repository root and its project documentation are the authoritative guides to the current source, tests, configuration, scripts, and supporting assets.
+
+---
+
+## Language metrics
+
+The starter kit keeps one runnable example per language in a separate folder. Each receives an equal 12.5% starter share; this is a visual comparison, not a claim that the repository contains equal amounts of each language. The repository also calculates source-file shares by bytes and file counts from `src/`, `starters/`, and `api/`, excluding assets, dependencies, and build output.
+
+<!-- language-metrics:start -->
+| Language | Equal starter share | Measured source share | Files | File types | Starter |
+|----------|---------------------|-----------------------|-------|------------|---------|
+| 🦀 Rust | 12.5% | 1.2% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 1.1% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 34.8% | 18 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 29.5% | 8 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 29.0% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+<!-- language-metrics:end -->
+
+Language metrics are generated with `npm run generate:language-metrics` before development and production builds.
 
 ---
 
